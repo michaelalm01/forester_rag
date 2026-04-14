@@ -1,0 +1,11 @@
+chromadb
+pdfplumber
+rank_bm25
+python-dotenv
+langchain
+langchain-community
+langchain-chroma
+langchain-text-splitters
+langchain-core
+langchain-ollama
+langchain-openai

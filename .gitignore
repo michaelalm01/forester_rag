@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Generated indexes (re-built from docs at runtime)
+chroma_db/
+bm25_index.pkl
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
